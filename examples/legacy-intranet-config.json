@@ -1,0 +1,6 @@
+{
+  "include_paths": [".", "lib", "includes"],
+  "document_root": ".",
+  "database_functions": ["legacyDbCall"],
+  "stored_procedure_prefixes": ["sp_"]
+}
